@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Manager</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <div>
+                <h1>Student Manager</h1>
+                <p class="page-subtitle">Track students, courses and enrollment details in one place.</p>
+            </div>
+            <div class="summary">
+                <span id="studentCount">0</span>
+                <small>students added</small>
+            </div>
+        </header>
+
+        <form id="studentForm" class="form-box">
+            <div class="field-group">
+                <label for="name">Name</label>
+                <input type="text"
+                       id="name"
+                       placeholder="Enter name"
+                       autocomplete="off"
+                       required>
+            </div>
+
+            <div class="field-group">
+                <label for="age">Age</label>
+                <input type="number"
+                       id="age"
+                       placeholder="Enter age"
+                       min="1"
+                       required>
+            </div>
+
+            <div class="field-group">
+                <label for="course">Course</label>
+                <input type="text"
+                       id="course"
+                       placeholder="Enter course"
+                       autocomplete="off"
+                       required>
+            </div>
+
+            <div class="button-row">
+                <button type="submit" class="primary-btn">Add Student</button>
+                <button type="button" id="resetBtn" class="secondary-btn">Reset</button>
+            </div>
+        </form>
+
+        <div id="status" class="status">Add a student to get started.</div>
+        <div id="studentList" class="student-list"></div>
+    </div>
+
+    <script src="student.js"></script>
+</body>
+</html>

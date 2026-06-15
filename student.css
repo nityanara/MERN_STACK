@@ -1,0 +1,232 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, #d7ecff 0%, transparent 35%),
+                radial-gradient(circle at bottom right, #f7d1e3 0%, transparent 30%),
+                linear-gradient(180deg, #eef5ff 0%, #f8fcff 100%);
+    color: #1a2634;
+}
+
+.container {
+    max-width: 620px;
+    margin: 48px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 28px;
+    box-shadow: 0 24px 70px rgba(26, 38, 52, 0.12);
+    backdrop-filter: blur(12px);
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    letter-spacing: 0.02em;
+}
+
+.page-subtitle {
+    margin: 8px 0 0;
+    color: #5b6f8f;
+    line-height: 1.6;
+    max-width: 360px;
+}
+
+.summary {
+    text-align: right;
+}
+
+.summary span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #3f72af;
+}
+
+.summary small {
+    display: block;
+    color: #66768a;
+}
+
+.form-box {
+    display: grid;
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.field-group {
+    display: grid;
+    gap: 8px;
+}
+
+label {
+    font-size: 0.95rem;
+    color: #42506b;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 16px 18px;
+    border: 1px solid #d7e3f1;
+    border-radius: 16px;
+    font-size: 1rem;
+    background: #fbfdff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    outline: none;
+    border-color: #5b8def;
+    box-shadow: 0 0 0 4px rgba(91, 141, 239, 0.16);
+    transform: translateY(-1px);
+}
+
+.button-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 15px 18px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.primary-btn {
+    background: #3f72af;
+    color: #ffffff;
+    box-shadow: 0 12px 24px rgba(63, 114, 175, 0.18);
+}
+
+.secondary-btn {
+    background: #eef4ff;
+    color: #2e3d60;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.primary-btn:hover {
+    background: #345d92;
+}
+
+.secondary-btn:hover {
+    background: #dfe8ff;
+}
+
+.status {
+    margin-bottom: 20px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    background: #eef4ff;
+    color: #3d5172;
+    line-height: 1.6;
+}
+
+.status-empty {
+    background: #fff5f7;
+    color: #7e374b;
+}
+
+.student-list {
+    display: grid;
+    gap: 18px;
+}
+
+.student-card {
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e6ecf6;
+    border-radius: 22px;
+    box-shadow: 0 12px 28px rgba(63, 114, 175, 0.09);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.student-card:hover {
+    transform: translateY(-3px);
+    border-color: #c7d7f2;
+}
+
+.card-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.student-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.25rem;
+}
+
+.student-card p {
+    margin: 4px 0;
+    color: #525f73;
+    line-height: 1.5;
+}
+
+.student-card p strong {
+    color: #2f4361;
+}
+
+.delete-btn {
+    min-width: 110px;
+    padding: 12px 14px;
+    background: #ef476f;
+    color: white;
+    border-radius: 14px;
+    font-weight: 700;
+    box-shadow: 0 10px 20px rgba(239, 71, 111, 0.2);
+}
+
+.delete-btn:hover {
+    background: #d83a63;
+}
+
+@media (max-width: 640px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .summary {
+        text-align: left;
+    }
+
+    .button-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 420px) {
+    .container {
+        margin: 24px 14px;
+        padding: 22px;
+    }
+
+    .page-header h1 {
+        font-size: 1.9rem;
+    }
+}
+
